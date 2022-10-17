@@ -31,7 +31,7 @@ As always, please remember to join the [Discord](https://discord.gg/Ct2vdVU5H3)!
 
 # Proxy Sites
 
-* School unblocked
+* School unblocked **(PS)**
 
 # Notice:
 
@@ -43,5 +43,6 @@ I am **NOT** responsible for loss of account(s). Use at your own risk.
 * **(CC)** = Cookie Clicker
 * **(AP)** = Any Page
 * **(B)** = Blooket
+* **(PS)** = Proxy Site
 
 
