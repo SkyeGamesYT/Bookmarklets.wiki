@@ -31,7 +31,9 @@ As always, please remember to join the [Discord](https://discord.gg/Ct2vdVU5H3)!
 
 # Proxy Sites
 
-* School unblocked **(PS)**
+* School unblocked (SHUT DOWN) **(PS)**
+
+* Other school unblocked **(PS)**
 
 # Notice:
 
