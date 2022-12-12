@@ -7,6 +7,8 @@ As always, please remember to join the [Discord](https://discord.gg/Ct2vdVU5H3)!
 
 * Blooket Multitool **(B)**
 
+* Better Blooket Multi **(B)**
+
 * Autoclicker **(AP)**
 
 * Multitool **(AP)**
