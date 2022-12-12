@@ -37,6 +37,8 @@ As always, please remember to join the [Discord](https://discord.gg/Ct2vdVU5H3)!
 
 * Other school unblocked **(PS)**
 
+* Working Unblocker **(PS)**
+
 # Notice:
 
 I am **NOT** responsible for loss of account(s). Use at your own risk.
